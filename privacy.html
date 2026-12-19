@@ -1,21 +1,80 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Floaty 개인정보처리방침</title>
-<style>body{font-family:system-ui,"Malgun Gothic",sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.7;color:#333}</style></head>
-<body>
-<h1>Floaty YouTube Player 개인정보처리방침</h1>
-<p>시행일: 2026년 12월 19일</p>
-<h2>1. 수집하는 정보</h2>
-<p>Floaty는 개발자 서버를 운영하지 않으며, 사용자의 정보를 개발자에게 수집하거나 전송하지 않습니다.</p>
+<title>개인정보처리방침 — Usagi Player</title>
+<meta name="description" content="Usagi Player 개인정보처리방침">
+<!-- Google Search Console 인증 태그를 여기에 붙여 넣으세요 (예: <meta name="google-site-verification" content="..."> ) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B0%3C/text%3E%3C/svg%3E">
+<style>
+:root{--pink:#ee7fb0;--pink2:#fbeaf3;--ink:#51394a;--muted:#8d7286;--line:#e9c6d9;--lav:#e8e0fb;--sky:#dcebfb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--ink);line-height:1.75;background:linear-gradient(160deg,#fbe1ee,#e8e0fb 55%,#dcebfb) fixed}
+a{color:#c4447f;text-underline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo span{color:var(--pink)}
+nav a.link{margin-left:18px;font-weight:600;text-decoration:none;color:var(--muted)}
+nav a.link:hover{color:var(--ink)}
+.hero{text-align:center;padding:48px 0 36px}
+.badge{display:inline-block;background:#fff;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;color:var(--muted)}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.15;margin:18px 0 12px;letter-spacing:-.03em}
+h1 em{font-style:normal;color:var(--pink)}
+.lead{max-width:620px;margin:0 auto 26px;color:var(--muted);font-size:18px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;border:2px solid #8a6478;background:linear-gradient(#fff,var(--pink2));box-shadow:0 4px 0 #8a6478;font-weight:800;color:var(--ink);text-decoration:none;margin:6px}
+.btn.primary{background:linear-gradient(#ffb3d3,var(--pink));color:#fff}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:0 0 0 #8a6478}
+.mock{margin:40px auto 0;max-width:340px;background:rgba(255,250,253,.93);border:2px solid #8a6478;border-radius:22px;padding:14px;box-shadow:0 10px 0 rgba(138,100,120,.25)}
+.mock .bar{display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-bottom:10px}
+.mock .screen{aspect-ratio:16/9;border-radius:14px;border:2px solid #8a6478;background:linear-gradient(135deg,#ffd3e6,#cdbcf7);display:grid;place-items:center;font-size:44px}
+.mock .ctl{display:flex;justify-content:center;gap:12px;margin-top:12px}
+.mock .ctl i{width:34px;height:34px;border-radius:50%;border:2px solid #8a6478;background:#fff;display:grid;place-items:center;font-style:normal;box-shadow:0 3px 0 #8a6478;font-size:13px}
+.mock .ctl i.p{width:46px;height:46px;background:var(--pink);color:#fff;font-size:17px}
+section{padding:34px 0}
+h2{font-size:28px;letter-spacing:-.02em;margin:0 0 6px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:rgba(255,250,253,.93);border:2px solid var(--line);border-radius:20px;padding:20px}
+.card .ic{font-size:30px}
+.card h3{margin:6px 0 4px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{counter-reset:s;list-style:none;padding:0;max-width:700px;margin:0 auto}
+.steps li{counter-increment:s;background:rgba(255,250,253,.93);border:2px solid var(--line);border-radius:18px;padding:14px 16px 14px 62px;margin-bottom:12px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;display:grid;place-items:center}
+.trust{background:#fff;border:2px dashed var(--pink);border-radius:22px;padding:24px;max-width:760px;margin:0 auto}
+.trust h3{margin:0 0 8px}.trust ul{margin:0;padding-left:20px}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:34px 0 50px}
+.doc{background:rgba(255,250,253,.95);border:2px solid var(--line);border-radius:22px;padding:28px;margin:10px 0 40px}
+.doc h2{text-align:left;font-size:21px;margin:22px 0 4px}
+.doc h1{font-size:30px;margin:0 0 4px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid var(--line);padding:8px 10px;text-align:left}th{background:var(--pink2)}
+</style></head>
+<body><div class="wrap">
+<nav><a class="logo" href="./">🐰 Usagi <span>Player</span></a><div><a class="link" href="./">홈</a></div></nav>
+<article class="doc">
+<h1>개인정보처리방침</h1>
+<p>Usagi Player Privacy Policy · 시행일 2026년 12월 19일</p>
+<h2>1. 개요</h2>
+<p>Usagi Player(이하 “앱”)는 서버를 운영하지 않으며, 사용자의 개인정보를 개발자에게 수집하거나 전송하지 않습니다. 모든 데이터는 사용자의 PC에서만 처리됩니다.</p>
 <h2>2. 사용자 PC에 저장되는 정보</h2>
-<ul>
-<li>Google 로그인 토큰과 사용자가 직접 입력한 OAuth 클라이언트 정보, YouTube Data API 키: Windows 보안 저장소(DPAPI)로 암호화되어 이 PC에만 저장됩니다.</li>
-<li>재생목록, 창 설정, 재생 기록: 이 PC의 앱 데이터에만 저장됩니다.</li>
-</ul>
-<h2>3. Google 사용자 데이터의 이용</h2>
-<p>Floaty는 사용자가 허용한 경우에 한해 YouTube 읽기 전용 권한(<code>https://www.googleapis.com/auth/youtube.readonly</code>)으로 사용자의 구독 채널 목록을 조회하여 앱 화면에만 표시합니다. 이 데이터는 개발자나 제3자에게 전송, 판매, 공유되지 않으며 광고 목적으로 사용되지 않습니다. Floaty의 Google API 정보 이용은 Google API 서비스 사용자 데이터 정책(제한적 사용 요구사항 포함)을 준수합니다.</p>
-<h2>4. 삭제 및 권한 취소</h2>
-<p>앱 설정의 "연결 해제"를 누르면 Google 쪽 토큰이 폐기되고 저장된 로그인 정보가 삭제됩니다. Google 계정의 "서드파티 앱 및 서비스" 설정에서도 언제든 권한을 취소할 수 있습니다.</p>
-<h2>5. 문의</h2>
+<table><tr><th>항목</th><th>저장 위치와 보호</th></tr>
+<tr><td>Google 로그인 토큰, 사용자가 직접 입력한 OAuth 클라이언트 정보</td><td>앱 데이터 폴더, Windows DPAPI로 암호화</td></tr>
+<tr><td>YouTube Data API 키</td><td>앱 데이터 폴더, Windows DPAPI로 암호화</td></tr>
+<tr><td>재생목록, 창 설정, 최근 재생 기록</td><td>앱 데이터 폴더(이 PC 내부)</td></tr></table>
+<h2>3. Google 사용자 데이터</h2>
+<p>사용자가 직접 로그인에 동의한 경우에 한해, 앱은 YouTube 읽기 전용 권한(<code>https://www.googleapis.com/auth/youtube.readonly</code>)으로 사용자의 구독 채널 목록과 연결된 채널 이름을 조회하여 앱 화면에만 표시합니다.</p>
+<ul><li>이 데이터는 개발자 또는 제3자에게 전송, 판매, 공유되지 않습니다.</li>
+<li>광고, 프로파일링, 인공지능 모델 학습에 사용되지 않습니다.</li>
+<li>앱의 Google API 정보 이용 및 다른 앱으로의 전송은 제한적 사용 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</li></ul>
+<h2>4. 보관 및 삭제</h2>
+<p>앱의 “연결 해제”를 누르면 Google 쪽 토큰이 폐기되고 PC에 저장된 로그인 정보가 삭제됩니다. 앱을 삭제하면 앱 데이터 폴더의 나머지 정보도 삭제할 수 있습니다. 사용자는 Google 계정의 “서드파티 앱 및 서비스”에서 언제든 접근 권한을 취소할 수 있습니다.</p>
+<h2>5. 쿠키 및 외부 서비스</h2>
+<p>앱 안의 영상 재생 화면은 YouTube가 제공하는 웹 페이지이며, 해당 페이지의 쿠키와 데이터 처리는 YouTube와 Google의 약관 및 개인정보처리방침을 따릅니다.</p>
+<h2>6. 방침의 변경</h2>
+<p>방침이 바뀌면 이 페이지에 시행일과 함께 게시합니다.</p>
+<h2>7. 문의</h2>
 <p><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
-</body></html>
+<hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+<h2>English summary</h2>
+<p>Usagi Player runs entirely on your computer and has no server. If you choose to sign in, it requests read-only YouTube access (youtube.readonly) solely to show your subscribed channels inside the app. Tokens and API keys are stored only on your PC, encrypted with Windows DPAPI, and are never sent to or shared with the developer or any third party. Disconnecting in the app revokes the token and deletes stored credentials. The app's use of Google API data adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+</article></div></body></html>
